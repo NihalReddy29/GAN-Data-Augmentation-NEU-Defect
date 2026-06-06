@@ -1,0 +1,2 @@
+baseline_10,baseline_20,baseline_30,mild_aug_10,mild_aug_20,mild_aug_30,gan_aug_10,gan_aug_20,gan_aug_30,ratio_10_25,ratio_10_50,ratio_10_100,ratio_10_200,ratio_20_25,ratio_20_50,ratio_20_100,ratio_20_200,ratio_30_25,ratio_30_50,ratio_30_100,ratio_30_200,classwise_10,classwise_20,classwise_30,fid_score
+95.56,96.94,98.33,91.67,96.94,95.56,85.83,90.83,93.89,94.44,95.0,93.89,91.94,97.22,97.22,95.0,93.89,98.06,96.67,95.28,93.61,93.89,96.94,98.06,0.901
